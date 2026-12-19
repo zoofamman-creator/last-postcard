@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Final: one sentence, 23 words, one touchable detail (a toaster), odd voice.
+// Final: a single sentence of 24 words, built on a toaster that keeps its habits and a chair left pulled out.
 const card =
   "Postcard to nobody: the toaster still pops at seven, so I butter both slices and leave one to go cold, like a pulled-out chair.";
 
